@@ -1,3 +1,8 @@
+## v0.32.0 (2026-12-17)
+
+#### :rocket: Enhancement
+* [#110](https://github.com/lblod/frontend-toezicht-abb/pull/110) [DL-7568]: Add link status component ([@NikiDeVisscher](https://github.com/NikiDeVisscher))
+
 ## v0.31.4 (2026-07-10)
 
 #### :bug: Bug Fix
